@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Titres de propriété — Les Dés sont Pipés</title>
+<style>
+  @page { size: A4; margin: 10mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, Helvetica, sans-serif; background: #fff; padding: 10px; }
+  h1 { font-size: 18px; text-align: center; margin-bottom: 4px; }
+  .note { text-align: center; font-size: 10px; color: #555; margin-bottom: 12px; }
+  .grid { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+  .card {
+    width: 58mm; border: 2px solid #111; border-radius: 6px;
+    overflow: hidden; page-break-inside: avoid; background: #fffdf5;
+  }
+  .head { color: #fff; text-align: center; padding: 6px 4px 5px; }
+  .head .band { font-size: 8px; letter-spacing: 1px; text-transform: uppercase; opacity: .85; }
+  .head .street { font-size: 12px; font-weight: bold; line-height: 1.15; }
+  .head.marron     { background: #8B5A2B; }
+  .head.bleuclair  { background: #6FA8DC; color: #10233a; }
+  .head.rose       { background: #E05780; }
+  .head.orange     { background: #E67E22; }
+  .head.rouge      { background: #C0392B; }
+  .head.jaune      { background: #D4AC0D; color: #2d2405; }
+  .head.vert       { background: #1E8449; }
+  .head.bleufonce  { background: #1A2E6E; }
+  table { width: 100%; border-collapse: collapse; font-size: 9px; }
+  td { padding: 2.5px 6px; border-bottom: 1px dotted #bbb; }
+  td:first-child { color: #444; width: 55%; }
+  td:last-child { text-align: right; font-weight: bold; }
+  .crit { margin: 4px 6px 6px; padding: 4px 6px; font-size: 9px;
+          border: 1.5px solid #111; border-radius: 4px; background: #fff3cd; }
+  .crit b { text-transform: uppercase; font-size: 8px; letter-spacing: .5px; }
+  .footer { text-align: center; font-size: 7px; color: #666; padding: 0 4px 5px; }
+  @media print { body { padding: 0; } .card { box-shadow: none; } }
+</style>
+</head>
+<body>
+<h1>TITRES DE PROPRIÉTÉ — « LES DÉS SONT PIPÉS »</h1>
+<div class="note">Adaptation pédagogique à but non lucratif, inspirée des mécaniques des jeux de type Monopoly.
+Monopoly est une marque déposée d'Hasbro ; ce jeu n'est pas affilié à Hasbro.</div>
+<div class="grid">
+
+<!-- MARRON -->
+<div class="card"><div class="head marron"><div class="band">Quartier populaire</div><div class="street">PORTE D'AUBERVILLIERS</div></div>
+<table><tr><td>Prix d'achat</td><td>60 €</td></tr><tr><td>Loyer</td><td>5 €</td></tr><tr><td>Quartier complet</td><td>10 €</td></tr></table>
+<div class="crit"><b>Critère d'accès :</b> Classes A, B, C — accessible à tous</div>
+<div class="footer">TITRE DE PROPRIÉTÉ</div></div>
+
+<div class="card"><div class="head marron"><div class="band">Quartier populaire</div><div class="street">BOULEVARD BARBÈS</div></div>
+<table><tr><td>Prix d'achat</td><td>120 €</td></tr><tr><td>Loyer</td><td>10 €</td></tr><tr><td>Quartier complet</td><td>20 €</td></tr></table>
+<div class="crit"><b>Critère d'accès :</b> Classes A, B, C — accessible à tous</div>
+<div class="footer">TITRE DE PROPRIÉTÉ</div></div>
+
+<!-- BLEU CLAIR -->
+<div class="card"><div class="head bleuclair"><div class="band">Quartier résidentiel</div><div class="street">BELLEVILLE</div></div>
+<table><tr><td>Prix d'achat</td><td>200 €</td></tr><tr><td>Loyer</td><td>15 €</td></tr><tr><td>Quartier complet</td><td>30 €</td></tr></table>
+<div class="crit"><b>Critère d'accès :</b> Classes A, B, C</div>
+<div class="footer">TITRE DE PROPRIÉTÉ</div></div>
+
+<div class="card"><div class="head bleuclair"><div class="band">Quartier résidentiel</div><div class="street">AVENUE DE LA RÉPUBLIQUE</div></div>
+<table><tr><td>Prix d'achat</td><td>250 €</td></tr><tr><td>Loyer</td><td>20 €</td></tr><tr><td>Quartier complet</td><td>40 €</td></tr></table>
+<div class="crit"><b>Critère d'accès :</b> Classes A, B, C</div>
+<div class="footer">TITRE DE PROPRIÉTÉ</div></div>
+
+<div class="card"><div class="head bleuclair"><div class="band">Quartier résidentiel</div><div class="street">RUE DE VAUGIRARD</div></div>
+<table><tr><td>Prix d'achat</td><td>300 €</td></tr><tr><td>Loyer</td><td>25 €</td></tr><tr><td>Quartier complet</td><td>50 €</td></tr></table>
+<div class="crit"><b>Critère d'accès :</b> Classes A, B, C</div>
+<div class="footer">TITRE DE PROPRIÉTÉ</div></div>
+
+<!-- ROSE -->
+<div class="card"><div class="head rose"><div class="band">Quartier animé</div><div class="street">RUE DE PARADIS</div></div>
+<table><tr><td>Prix d'achat</td><td>400 €</td></tr><tr><td>Loyer</td><td>35 €</td></tr><tr><td>Quartier complet</td><td>70 €</td></tr></table>
+<div class="crit"><b>Critère d'accès :</b> Classes A, B, C</div>
+<div class="footer">TITRE DE PROPRIÉTÉ</div></div>
+
+<div class="card"><div class="head rose"><div class="band">Quartier animé</div><div class="street">BOULEVARD DE LA VILLETTE</div></div>
+<table><tr><td>Prix d'achat</td><td>500 €</td></tr><tr><td>Loyer</td><td>45 €</td></tr><tr><td>Quartier complet</td><td>90 €</td></tr></table>
+<div class="crit"><b>Critère d'accès :</b> Classes A, B, C</div>
+<div class="footer">TITRE DE PROPRIÉTÉ</div></div>
+
+<div class="card"><div class="head rose"><div class="band">Quartier animé</div><div class="street">AVENUE DE NEUILLY</div></div>
+<table><tr><td>Prix d'achat</td><td>600 €</td></tr><tr><td>Loyer</td><td>55 €</td></tr><tr><td>Quartier complet</td><td>110 €</td></tr></table>
+<div class="crit"><b>Critère d'accès :</b> Classes A, B, C</div>
+<div class="footer">TITRE DE PROPRIÉTÉ</div></div>
+
+<!-- ORANGE -->
+<div class="card"><div class="head orange"><div class="band">Quartier convoité</div><div class="street">RUE AUBER</div></div>
+<table><tr><td>Prix d'achat</td><td>750 €</td></tr><tr><td>Loyer</td><td>60 €</td></tr><tr><td>Quartier complet</td><td>120 €</td></tr></table>
+<div class="crit"><b>Critère d'accès :</b> Classes A et B seulement</div>
+<div class="footer">TITRE DE PROPRIÉTÉ</div></div>
+
+<div class="card"><div class="head orange"><div class="band">Quartier convoité</div><div class="street">BOULEVARD GAMBETTA</div></div>
+<table><tr><td>Prix d'achat</td><td>850 €</td></tr><tr><td>Loyer</td><td>70 €</td></tr><tr><td>Quartier complet</td><td>140 €</td></tr></table>
+<div class="crit"><b>Critère d'accès :</b> Classes A et B seulement</div>
+<div class="footer">TITRE DE PROPRIÉTÉ</div></div>
+
+<!-- ROUGE -->
+<div class="card"><div class="head rouge"><div class="band">Quartier d'affaires</div><div class="street">AVENUE MATIGNON</div></div>
+<table><tr><td>Prix d'achat</td><td>1 000 €</td></tr><tr><td>Loyer</td><td>90 €</td></tr><tr><td>Quartier complet</td><td>180 €</td></tr></table>
+<div class="crit"><b>Critère d'accès :</b> Classes A et B seulement</div>
+<div class="footer">TITRE DE PROPRIÉTÉ</div></div>
+
+<div class="card"><div class="head rouge"><div class="band">Quartier d'affaires</div><div class="street">BOULEVARD MALESHERBES</div></div>
+<table><tr><td>Prix d'achat</td><td>1 100 €</td></tr><tr><td>Loyer</td><td>100 €</td></tr><tr><td>Quartier complet</td><td>200 €</td></tr></table>
+<div class="crit"><b>Critère d'accès :</b> Classes A et B seulement</div>
+<div class="footer">TITRE DE PROPRIÉTÉ</div></div>
+
+<div class="card"><div class="head rouge"><div class="band">Quartier d'affaires</div><div class="street">AVENUE HENRI-MARTIN</div></div>
+<table><tr><td>Prix d'achat</td><td>1 200 €</td></tr><tr><td>Loyer</td><td>110 €</td></tr><tr><td>Quartier complet</td><td>220 €</td></tr></table>
+<div class="crit"><b>Critère d'accès :</b> Classes A et B seulement</div>
+<div class="footer">TITRE DE PROPRIÉTÉ</div></div>
+
+<!-- JAUNE -->
+<div class="card"><div class="head jaune"><div class="band">Quartier des hauts salaires</div><div class="street">FAUBOURG SAINT-HONORÉ</div></div>
+<table><tr><td>Prix d'achat</td><td>1 300 €</td></tr><tr><td>Loyer</td><td>125 €</td></tr><tr><td>Quartier complet</td><td>250 €</td></tr></table>
+<div class="crit"><b>Critère d'accès :</b> Classe A uniquement</div>
+<div class="footer">TITRE DE PROPRIÉTÉ</div></div>
+
+<div class="card"><div class="head jaune"><div class="band">Quartier des hauts salaires</div><div class="street">PLACE DE LA BOURSE</div></div>
+<table><tr><td>Prix d'achat</td><td>1 400 €</td></tr><tr><td>Loyer</td><td>135 €</td></tr><tr><td>Quartier complet</td><td>270 €</td></tr></table>
+<div class="crit"><b>Critère d'accès :</b> Classe A uniquement</div>
+<div class="footer">TITRE DE PROPRIÉTÉ</div></div>
+
+<div class="card"><div class="head jaune"><div class="band">Quartier des hauts salaires</div><div class="street">BOULEVARD LAFAYETTE</div></div>
+<table><tr><td>Prix d'achat</td><td>1 500 €</td></tr><tr><td>Loyer</td><td>150 €</td></tr><tr><td>Quartier complet</td><td>300 €</td></tr></table>
+<div class="crit"><b>Critère d'accès :</b> Classe A uniquement</div>
+<div class="footer">TITRE DE PROPRIÉTÉ</div></div>
+
+<!-- VERT -->
+<div class="card"><div class="head vert"><div class="band">Quartier de l'héritage</div><div class="street">AVENUE BRETEUIL</div></div>
+<table><tr><td>Prix d'achat</td><td>1 600 €</td></tr><tr><td>Loyer</td><td>165 €</td></tr><tr><td>Quartier complet</td><td>330 €</td></tr></table>
+<div class="crit"><b>Critère d'accès :</b> Classes A et B seulement</div>
+<div class="footer">TITRE DE PROPRIÉTÉ</div></div>
+
+<div class="card"><div class="head vert"><div class="band">Quartier de l'héritage</div><div class="street">AVENUE FOCH</div></div>
+<table><tr><td>Prix d'achat</td><td>1 700 €</td></tr><tr><td>Loyer</td><td>175 €</td></tr><tr><td>Quartier complet</td><td>350 €</td></tr></table>
+<div class="crit"><b>Critère d'accès :</b> Classes A et B seulement</div>
+<div class="footer">TITRE DE PROPRIÉTÉ</div></div>
+
+<div class="card"><div class="head vert"><div class="band">Quartier de l'héritage</div><div class="street">BOULEVARD DES CAPUCINES</div></div>
+<table><tr><td>Prix d'achat</td><td>1 800 €</td></tr><tr><td>Loyer</td><td>190 €</td></tr><tr><td>Quartier complet</td><td>380 €</td></tr></table>
+<div class="crit"><b>Critère d'accès :</b> Classes A et B seulement</div>
+<div class="footer">TITRE DE PROPRIÉTÉ</div></div>
+
+<!-- BLEU FONCÉ -->
+<div class="card"><div class="head bleufonce"><div class="band">Sommet — héréditaire</div><div class="street">AVENUE DES CHAMPS-ÉLYSÉES</div></div>
+<table><tr><td>Prix d'achat</td><td>1 900 €</td></tr><tr><td>Loyer</td><td>210 €</td></tr><tr><td>Quartier complet</td><td>420 €</td></tr></table>
+<div class="crit"><b>Critère d'accès :</b> Classe A uniquement</div>
+<div class="footer">TITRE DE PROPRIÉTÉ</div></div>
+
+<div class="card"><div class="head bleufonce"><div class="band">Sommet — héréditaire</div><div class="street">RUE DE LA PAIX</div></div>
+<table><tr><td>Prix d'achat</td><td>2 000 €</td></tr><tr><td>Loyer</td><td>250 €</td></tr><tr><td>Quartier complet</td><td>500 €</td></tr></table>
+<div class="crit"><b>Critère d'accès :</b> Classe A uniquement</div>
+<div class="footer">TITRE DE PROPRIÉTÉ</div></div>
+
+</div>
+</body>
+</html>
