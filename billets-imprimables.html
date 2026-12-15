@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Billets et billets de dette — Les Dés sont Pipés</title>
+<style>
+  @page { size: A4; margin: 8mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, Helvetica, sans-serif; background: #fff; padding: 8px; }
+  h1 { font-size: 16px; text-align: center; margin-bottom: 3px; }
+  .note { text-align: center; font-size: 9px; color: #555; margin-bottom: 10px; }
+  h2 { font-size: 13px; margin: 14px 0 8px; text-align: center; }
+  .grid { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .bill {
+    width: 95mm; height: 45mm; border: 2.5px solid #111; border-radius: 8px;
+    position: relative; overflow: hidden; page-break-inside: avoid;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .bill .brand { position: absolute; top: 3mm; left: 4mm; font-size: 8px; font-weight: bold; letter-spacing: 1px; }
+  .bill .foot  { position: absolute; bottom: 2.5mm; left: 0; right: 0; text-align: center; font-size: 6.5px; opacity: .75; }
+  .bill .val   { font-size: 34px; font-weight: bold; }
+  .bill .unit  { font-size: 15px; font-weight: bold; margin-left: 3px; }
+  .bill .corner { position: absolute; font-size: 13px; font-weight: bold; }
+  .bill .tl { top: 2.5mm; right: 4mm; } .bill .bl { bottom: 2.5mm; left: 4mm; }
+  .b1    { background: #f2ede4; } .b1 .val, .b1 .unit, .b1 .corner { color: #6b5d45; }
+  .b5    { background: #fbe3ec; } .b5 .val, .b5 .unit, .b5 .corner { color: #a83264; }
+  .b20   { background: #fff3c4; } .b20 .val, .b20 .unit, .b20 .corner { color: #8a6d00; }
+  .b50   { background: #dff2e1; } .b50 .val, .b50 .unit, .b50 .corner { color: #1e7a34; }
+  .b100  { background: #dcebfb; } .b100 .val, .b100 .unit, .b100 .corner { color: #1a4e8a; }
+  .b500  { background: #ece1f7; } .b500 .val, .b500 .unit, .b500 .corner { color: #5e2d91; }
+  .b1000 { background: #ffe9b8; } .b1000 .val, .b1000 .unit, .b1000 .corner { color: #7a5200; }
+  .b2000 { background: #2b2b2b; } .b2000 .val, .b2000 .unit, .b2000 .corner { color: #ffd76a; }
+  .b2000 .brand { color: #ffd76a; } .b2000 .foot { color: #ffd76a; opacity: .8; }
+  .dette { background: #fbe0e0; border-color: #8a1c1c; border-style: dashed; }
+  .dette .val, .dette .unit, .dette .corner { color: #8a1c1c; }
+  .dette .brand { color: #8a1c1c; }
+  .dette .tag { position: absolute; top: 3mm; left: 0; right: 0; text-align: center;
+                font-size: 9px; font-weight: bold; letter-spacing: 2px; color: #8a1c1c; }
+  .dette .val { margin-top: 6mm; }
+  .sep { page-break-before: always; }
+</style>
+</head>
+<body>
+<h1>BILLETS — « LES DÉS SONT PIPÉS »</h1>
+<div class="note">Adaptation pédagogique à but non lucratif, inspirée des mécaniques des jeux de type Monopoly.
+Monopoly est une marque déposée d'Hasbro ; ce jeu n'est pas affilié à Hasbro. Sans valeur réelle.
+Imprimez la page autant de fois que nécessaire (chaque impression = 1 exemplaire de chaque billet de la page).</div>
+
+<h2>Billets (à créditer aux joueurs)</h2>
+<div class="grid">
+  <div class="bill b1"><span class="brand">LES DÉS SONT PIPÉS</span><span class="val">1</span><span class="unit">€</span><span class="corner tl">1</span><span class="corner bl">1</span><span class="foot">Jeu pédagogique — sans valeur réelle</span></div>
+  <div class="bill b5"><span class="brand">LES DÉS SONT PIPÉS</span><span class="val">5</span><span class="unit">€</span><span class="corner tl">5</span><span class="corner bl">5</span><span class="foot">Jeu pédagogique — sans valeur réelle</span></div>
+  <div class="bill b20"><span class="brand">LES DÉS SONT PIPÉS</span><span class="val">20</span><span class="unit">€</span><span class="corner tl">20</span><span class="corner bl">20</span><span class="foot">Jeu pédagogique — sans valeur réelle</span></div>
+  <div class="bill b50"><span class="brand">LES DÉS SONT PIPÉS</span><span class="val">50</span><span class="unit">€</span><span class="corner tl">50</span><span class="corner bl">50</span><span class="foot">Jeu pédagogique — sans valeur réelle</span></div>
+  <div class="bill b100"><span class="brand">LES DÉS SONT PIPÉS</span><span class="val">100</span><span class="unit">€</span><span class="corner tl">100</span><span class="corner bl">100</span><span class="foot">Jeu pédagogique — sans valeur réelle</span></div>
+  <div class="bill b500"><span class="brand">LES DÉS SONT PIPÉS</span><span class="val">500</span><span class="unit">€</span><span class="corner tl">500</span><span class="corner bl">500</span><span class="foot">Jeu pédagogique — sans valeur réelle</span></div>
+  <div class="bill b1000"><span class="brand">LES DÉS SONT PIPÉS</span><span class="val">1 000</span><span class="unit">€</span><span class="corner tl">1000</span><span class="corner bl">1000</span><span class="foot">Jeu pédagogique — sans valeur réelle</span></div>
+  <div class="bill b2000"><span class="brand">LES DÉS SONT PIPÉS</span><span class="val">2 000</span><span class="unit">€</span><span class="corner tl">2000</span><span class="corner bl">2000</span><span class="foot">Jeu pédagogique — sans valeur réelle</span></div>
+</div>
+
+<h2 class="sep">Billets de dette (à remettre au joueur endetté — rouges, en pointillés)</h2>
+<div class="grid">
+  <div class="bill dette"><span class="tag">BILLET DE DETTE</span><span class="brand">LES DÉS SONT PIPÉS</span><span class="val">−5</span><span class="unit">€</span><span class="corner tl">−5</span><span class="corner bl">−5</span><span class="foot">À régler à la banque — se cumule avec vos avoirs</span></div>
+  <div class="bill dette"><span class="tag">BILLET DE DETTE</span><span class="brand">LES DÉS SONT PIPÉS</span><span class="val">−20</span><span class="unit">€</span><span class="corner tl">−20</span><span class="corner bl">−20</span><span class="foot">À régler à la banque — se cumule avec vos avoirs</span></div>
+  <div class="bill dette"><span class="tag">BILLET DE DETTE</span><span class="brand">LES DÉS SONT PIPÉS</span><span class="val">−50</span><span class="unit">€</span><span class="corner tl">−50</span><span class="corner bl">−50</span><span class="foot">À régler à la banque — se cumule avec vos avoirs</span></div>
+  <div class="bill dette"><span class="tag">BILLET DE DETTE</span><span class="brand">LES DÉS SONT PIPÉS</span><span class="val">−100</span><span class="unit">€</span><span class="corner tl">−100</span><span class="corner bl">−100</span><span class="foot">À régler à la banque — se cumule avec vos avoirs</span></div>
+  <div class="bill dette"><span class="tag">BILLET DE DETTE</span><span class="brand">LES DÉS SONT PIPÉS</span><span class="val">−500</span><span class="unit">€</span><span class="corner tl">−500</span><span class="corner bl">−500</span><span class="foot">À régler à la banque — se cumule avec vos avoirs</span></div>
+  <div class="bill dette"><span class="tag">BILLET DE DETTE</span><span class="brand">LES DÉS SONT PIPÉS</span><span class="val">−1 000</span><span class="unit">€</span><span class="corner tl">−1000</span><span class="corner bl">−1000</span><span class="foot">À régler à la banque — se cumule avec vos avoirs</span></div>
+</div>
+
+</body>
+</html>
