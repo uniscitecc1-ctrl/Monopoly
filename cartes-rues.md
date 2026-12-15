@@ -45,11 +45,12 @@ Ouvrier·ère qualifié·e · **C** = Précaire / Nouvel·le arrivant·e.
 
 ---
 
-## ORANGE — 2 rues · accès : Classes A, B
+## ORANGE — 3 rues · accès : Classes A, B
 
 | Rue | Prix | Loyer | Quartier complet | Critère d'accès |
 |---|---|---|---|---|
 | Rue Auber | 750 € | 60 € | 120 € | Classes A, B |
+| Rue Gustave Cuvelier | 800 € | 65 € | 130 € | Classes A, B |
 | Boulevard Gambetta | 850 € | 70 € | 140 € | Classes A, B |
 
 ---
@@ -105,7 +106,7 @@ Ouvrier·ère qualifié·e · **C** = Précaire / Nouvel·le arrivant·e.
 | Marron | 2 | 60–120 € | 5–10 € | A, B, C |
 | Bleu clair | 3 | 200–300 € | 15–25 € | A, B, C |
 | Rose | 3 | 400–600 € | 35–55 € | A, B, C |
-| Orange | 2 | 750–850 € | 60–70 € | A, B |
+| Orange | 3 | 750–850 € | 60–70 € | A, B |
 | Rouge | 3 | 1 000–1 200 € | 90–110 € | A, B |
 | Jaune | 3 | 1 300–1 500 € | 125–150 € | A |
 | Vert | 3 | 1 600–1 800 € | 165–190 € | A, B |
